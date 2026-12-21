@@ -1,24 +1,33 @@
 const experiences = [
   {
-    role: "Freelance Web Developer",
-    org: "Waterloo Region",
-    period: "Oct 2024 – Present",
+    role: "AI Product Engineering Intern",
+    org: "TechX Labs",
+    period: "May 2026 – Aug 2026 · Remote",
     bullets: [
-      "Operating a local web development business targeting trades businesses (painters, landscapers, contractors) in the Waterloo Region",
-      "Built demo landing pages and one-page website packages for prospective clients using modern responsive design",
-      "Developed and executed a lead generation pipeline using Google Maps data extraction, tiered lead qualification, and structured text/email outreach",
-      "Managing a pipeline of 10+ qualified leads across multiple trades verticals",
+      "Developed mock agent runners for an AI agent marketplace, mapping agent manifests to required tools and simulating outputs to validate execution contracts before live LLM integration",
+      "Diagnosed and resolved hardcoded trace lookup failures, restoring accurate endpoint behavior across agent execution paths and preventing silent failures during sprint testing",
+      "Authored Jest end-to-end tests for multi-step agent runs using mock tool-call traces, validating intermediate results and final outputs and establishing reusable test patterns",
+      "Analyzed and standardized agent manifests, tool-call definitions, permission scopes, and input/output schemas across agent categories",
+      "Built a FastAPI health endpoint and React marketplace cards displaying live agent metadata, including names, categories, ratings, and tags",
+    ],
+  },
+  {
+    role: "Freelance Web Developer",
+    org: "Independent",
+    period: "Oct 2024 – Present · Waterloo Region",
+    bullets: [
+      "Built a lead generation pipeline with Google Maps data extraction, qualification scoring, and automated outreach, identifying 10+ qualified trades businesses",
+      "Design and deliver responsive websites and demo landing pages (HTML, CSS, Sass) for prospective painting, landscaping, and contracting clients",
     ],
   },
   {
     role: "Software Developer (Volunteer)",
-    org: "Conestoga College",
-    period: "Sep 2024 – Present · Waterloo, Canada",
+    org: "Conestoga College – Google Developer Group",
+    period: "Sep 2024 – Present · Waterloo, ON",
     bullets: [
-      "Contributed to a full-stack web app for campus event discovery with React, TypeScript, and Node.js, delivering 3 production-ready features across 2 sprint cycles",
-      "Designed and implemented 5 reusable UI components in React adopted across 2 separate GDSC project teams",
-      "Led code review sessions for a team of 4, identifying and resolving 12+ issues related to API error handling and component state management",
-      "Integrated a third-party REST API for real-time event data, reducing manual content updates by approximately 70%",
+      "Implemented three features over two sprints for a full-stack campus event app (React, TypeScript, Node.js)",
+      "Developed five reusable React components adopted by two GDG project teams",
+      "Oversee code reviews for a team of four, resolving 12+ API error-handling and state management issues",
     ],
   },
 ];
