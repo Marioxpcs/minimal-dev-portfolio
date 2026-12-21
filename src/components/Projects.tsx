@@ -12,7 +12,7 @@ const projects = [
   {
     title: "Kakeru — Semantic Anime Recommendation Engine",
     description:
-      "Full-stack recommendation engine that matches natural language queries against 1,050+ enriched anime titles. Built a vector search pipeline with Cohere embeddings and HNSW indexing on Supabase pgvector, and streamed Claude-generated explanations over SSE. Cut end-to-end recommendation latency from 28 seconds to under 5 by optimizing the query and embedding pipeline. Resolved Google OAuth session persistence issues and added content filtering.",
+      "Full-stack recommendation engine that answers natural language queries using FastAPI, Next.js, Supabase (pgvector), Cohere embeddings and the Claude API. Reduced end-to-end recommendation latency from 28 seconds to under 5 seconds through query and embedding pipeline optimization. Resolved Google OAuth session persistence issues and implemented content filtering to improve reliability.",
     tech: ["Python", "FastAPI", "Next.js", "Supabase (pgvector)", "Cohere Embeddings", "Claude API"],
   },
   {
@@ -21,18 +21,6 @@ const projects = [
       "Modular engine that estimates game win probabilities and player stat projections from historical games, player statistics, injury reports, projected lineups and roster continuity. Uses SQLite-backed caching and modular data pipelines, covered by 61 passing tests.",
     tech: ["Python", "pandas", "scikit-learn", "SQLite", "pytest"],
     github: "https://github.com/Marioxpcs/nba-predictive-analytics-engine",
-  },
-  {
-    title: "Hive Job Match Agent — Open-Source Contribution (Aden, YC W24)",
-    description:
-      "Contributed a Job Match Agent to Hive, an open-source agentic framework built by YC-backed startup Aden, using the framework's graph-based execution model. Built a multi-node agent graph with fan-out/fan-in execution for parallel resume-to-job matching, leveraging LiteLLM for model-agnostic LLM calls and Pydantic v2 for output validation. Integrated MCP tool servers for web search (Google Custom Search API) and file I/O, enabling autonomous job listing evaluation.",
-    tech: ["Python 3.11+", "Claude Sonnet", "LiteLLM", "Pydantic v2", "MCP", "FastMCP", "Textual TUI"],
-  },
-  {
-    title: "DateMeNot — Satirical Bad-Date Generator",
-    description:
-      "Built at the Stupid Ideas Hackathon (Waterloo): a satirical web app generating bad date scenarios using the Claude API. Collaborated in a team of 3, handling full-stack development with Next.js and prompt engineering tuned for comedic output.",
-    tech: ["Next.js", "TypeScript", "Claude API"],
   },
 ];
 
