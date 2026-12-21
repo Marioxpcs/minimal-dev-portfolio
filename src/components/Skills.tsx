@@ -1,18 +1,10 @@
 const skills = {
-  Languages: ["TypeScript", "JavaScript", "Python", "Java", "SQL", "C#"],
-  Frontend: ["React.js", "React Native", "Expo", "TailwindCSS"],
-  Backend: ["Node.js", "Express.js", "FastAPI", "REST APIs"],
-  Databases: ["MongoDB", "Firebase", "PostgreSQL", "MySQL", "Supabase (pgvector)", "Redis"],
-  "Cloud & DevOps": ["AWS Lambda", "S3", "RDS", "Docker", "Railway", "Heroku", "GitHub Actions"],
-  "AI/ML": [
-    "Claude API",
-    "OpenAI API",
-    "Cohere Embeddings",
-    "Google Vision API",
-    "Vector Search (HNSW)",
-    "SSE Streaming",
-  ],
-  Tools: ["Git", "GitHub", "Figma", "Selenium WebDriver", "Postman"],
+  Languages: ["Python", "TypeScript", "JavaScript", "Java", "C#", "Go", "SQL"],
+  "AI & LLMs": ["Claude API", "OpenAI API", "LiteLLM", "MCP", "Cohere Embeddings", "pgvector", "HNSW Vector Search", "Google Vision API"],
+  "Backend & Data": ["FastAPI", "Node.js", "Express.js", "REST APIs", "SSE", "PostgreSQL", "Supabase", "Redis", "MongoDB", "Firebase", "SQLite"],
+  Frontend: ["React", "Next.js", "React Native", "Tailwind CSS"],
+  "Testing & DevOps": ["pytest", "Jest", "Selenium WebDriver", "Docker", "GitHub Actions", "AWS (Lambda, S3, RDS)", "Git"],
+  "Data & Analytics": ["pandas", "scikit-learn", "Data Processing", "Predictive Modelling"],
 };
 
 const Skills = () => {
